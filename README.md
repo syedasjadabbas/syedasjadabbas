@@ -163,7 +163,7 @@ Adaptive-bitrate streaming with background transcoding, built during my SVYPE in
 |:---|:---|
 | **Stack** | React · TypeScript · FastAPI · PostgreSQL · Redis · FFmpeg · HLS.js · Docker · k6 |
 | **How it works** | Uploads are transcoded in background FFmpeg jobs into 1080p, 720p and 480p HLS renditions; Redis caches hot data in front of PostgreSQL |
-| **Measured** | 650 req/s at 500 concurrent users with 0% failures (local k6 benchmark, 4 workers), a 7.7× throughput gain from 84 req/s; keyset pagination cut a deep-page query from ~295 ms to 0.27 ms; 59/59 backend tests passing |
+| **Measured** | 650 req/s at 500 concurrent users with 0% failures (local k6 benchmark, 4 workers), a 7.7× throughput gain from 84 req/s; keyset pagination cut a deep-page query from ~295 ms to 0.27 ms; 96/96 backend tests passing |
 | **Links** | [Repository](https://github.com/syedasjadabbas/ZePlay) · [Case study](https://www.syedasjadabbas.dev/case-study/zeplay/) |
 
 </details>
